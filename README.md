@@ -1,16 +1,15 @@
-## Hi there 👋
+# Привет! Я Асадбек 👋
 
-<!--
-**bazarbaevasadbeksambo-cmyk/bazarbaevasadbeksambo-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Я начинающий фронтенд-разработчик и веб-дизайнер из Ташкента. Создаю современные, адаптивные и быстрые сайты под ключ: от идеи и макета в Figma до готового рабочего кода.
 
-Here are some ideas to get you started:
+### 🛠️ Мой стек технологий и инструменты:
+- **Design:** Figma
+- **Frontend:** HTML5, CSS3, JavaScript (в процессе изучения)
+- **Стилизация:** Tailwind CSS
+- **AI & Workflow:** Claude, Gemini, Google Stitch
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Мой подход к работе:
+Я ценю время своих клиентов, поэтому оптимизирую процесс разработки. Проектирую интерфейсы в Figma, создаю чистый и адаптивный код по современным стандартам веб-верстки. Внимательно отношусь к деталям, тщательно тестирую каждый сайт на ошибки и кроссбраузерность, чтобы финальный продукт работал быстро и идеально на любых устройствах.
+
+📫 **Как со мной связаться:** Telegram: @asadbek_11022
+
